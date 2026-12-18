@@ -1,5 +1,4 @@
 # GitContext — Codebase Intelligence & Developer Copilot
-
 **Understand any codebase. Find relevant code. Get answers backed by source-code evidence.**
 
 GitContext is an AI-powered codebase intelligence system designed to help developers understand large and unfamiliar software repositories.
